@@ -1,0 +1,24 @@
+{
+  "format": "lmb-knowledge",
+  "format_version": 1,
+  "entries": [
+    {
+      "id": "local-determinism",
+      "title": "Deterministic skill selection",
+      "tags": ["skills", "reproducibility"],
+      "content": "A skill matches only when every configured phrase is present in the input using case-insensitive substring matching. Matches are ordered by descending priority, then ascending stable ID. Skills contain ordered declarative steps and never execute code, shell commands, or external tools."
+    },
+    {
+      "id": "prompt-variables",
+      "title": "Prompt template variables",
+      "tags": ["prompts", "validation"],
+      "content": "Prompt templates use {{variable_name}} placeholders. A preview is valid only when every placeholder has an explicit value. Rendered values are inserted once and are not recursively expanded. Review private data before saving or sharing prompts."
+    },
+    {
+      "id": "kpi-cost-boundary",
+      "title": "Observed KPI versus estimated cost",
+      "tags": ["metrics", "cost"],
+      "content": "Run counts and elapsed training duration are observed local records. A cost estimate multiplies observed training wall time by a user-entered compute price per hour; it is an assumption-based estimate and excludes idle time, hardware purchase, energy, and other costs."
+    }
+  ]
+}
